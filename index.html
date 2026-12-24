@@ -1,36 +1,30 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Thu âm</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline'">
-<style>:root{color-scheme:light dark;--acc:light-dark(#0f52ba,#8ab6ff)}*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:flex;flex-direction:column;justify-content:space-between;padding:max(20px,env(safe-area-inset-top)) 20px max(28px,env(safe-area-inset-bottom));font:17px/1.45 -apple-system,system-ui,sans-serif;background:light-dark(#fff,#131416);color:light-dark(#1b1d21,#eeeff1);text-align:center}
-main{margin:auto;width:100%;max-width:460px}h1{font-size:24px;line-height:1.3;margin:0;text-wrap:balance}#tg{color:light-dark(#62666d,#a3a8b0);font-variant-numeric:tabular-nums}#song{display:flex;align-items:center;justify-content:center;gap:5px;height:110px;margin:28px 0 8px}#song i{width:5px;height:100%;border-radius:3px;background:var(--acc);transform:scaleY(.08)}
-footer{width:100%;max-width:460px;margin:auto 0 0;align-self:center}button{display:block;width:100%;min-height:54px;font:inherit;font-weight:600;border:0;border-radius:10px;background:none;color:var(--acc);cursor:pointer}#xong{background:light-dark(#0f52ba,#15489a);color:#fff;margin-bottom:6px}[hidden]{display:none!important}:focus-visible{outline:3px solid #f0a81c;outline-offset:2px}</style></head>
-<body><main><h1 id="tt" role="status">Đang mở micro</h1><div id="song" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p id="tg">0:00</p></main><footer><button id="xong" hidden>Nói xong, ghi luôn</button><button id="lai" hidden>Thử lại</button><button id="huy">Hủy</button></footer>
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Sổ tay</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline' https://fonts.googleapis.com;font-src https://fonts.gstatic.com;img-src data:;connect-src https://script.google.com https://script.googleusercontent.com;base-uri 'none';form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Sổ tay"><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACZUlEQVR42u3by20DMQxAQXfg3lKWC/IhzdFnAwHyW4mkOMRrQPQgiXeV2/3jU/qymxUIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BITgkOASH4BAcgkNwCA7BITgEhwSH4BAcgkNwaCaOxzP08+AQHHDAAQcccMABBxxwwAEHHHDAAQcccMABh+AQHHDAAQcccMABBxxwwAEHHHDAAQcccAgOwfFemN8MHAYOOOCAAw444IADDjjggAMOOOCAAw444IDDwGHggAMOOOCA4w+fKBxwfPNZwgFHrDg1HCP+OIBjKI51B4djyhcKOGbhWH12OKY8hIBjCo49B4cDDjgOwrHt1HCc/74DjhE4Nh8ZDjLgaI4j5bBwkAHHJByJKOEYIQMOMuDoiSP9gHCQAUcrHEWOBsd/93WqDDguW9Z5MuC4clMHfD2BY+GmTpIBx/VrOuMXChyr1nSGDDhK/MAv+50cjuTPr/LTGjgWrqm1DDiSfRR/wgtHmo/6z/7hyPHR4sUQHAk+urwyhGO3j0Yvk+GovrheNwfg2Le7dtdK4Ni0vo53juDYscGmF9LgWL7EvrcV4Vi+RzhOu2B83i1oOGptMyoNHIUWGsUGjio7jXoDR4m1RsmBI3+zUXXgyF8uHEP/V7b1v+/CkbniqD1wpG05yg8cBg444IADDjjggAMOOOCAAw444IADDjjggMPAYeCAAw444IADDjjggAOOgjhUPzgEh+AQHIJDcAgOwSE4BIfgkOAQHIJDcAgOwSE4BIfgEBwSHIJDcAgOwSE4BIfgEByCQ4JDcAgOwaEtvQAHm6UJ9rOaMQAAAABJRU5ErkJggg==">
+<style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;min-height:100dvh;padding:max(48px,env(safe-area-inset-top)) 20px 32px;font:17px/1.5 -apple-system,system-ui,sans-serif;background:light-dark(#fff,#131416);color:light-dark(#1b1d21,#eeeff1)}main{max-width:460px;margin:auto}h1{font-size:24px;line-height:1.3;margin:0 0 8px}p{margin:0 0 20px}textarea{display:block;width:100%;min-height:110px;font:16px/1.4 inherit;font-size:16px;padding:12px;border:1px solid light-dark(#8a909a,#777d87);border-radius:10px;background:none;color:inherit}button{display:block;width:100%;min-height:54px;margin-top:12px;font:inherit;font-weight:600;border:0;border-radius:10px;background:light-dark(#0f52ba,#15489a);color:#fff}[hidden]{display:none!important}:focus-visible{outline:3px solid #f0a81c;outline-offset:2px}</style></head>
+<body><main><h1 id="tt" role="status">Đang mở sổ</h1><p id="gt"></p><form id="f" hidden><textarea id="o" aria-label="Đường dẫn app" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button>Mở sổ</button></form><button id="lai" hidden>Thử lại</button></main>
 <script>
-// Trang này chỉ thu âm rồi trả đoạn thu cho app Sổ tay đã mở nó. Không lưu, không gửi đi đâu khác.
-const $=i=>document.getElementById(i),q=new URLSearchParams(location.hash.slice(1)),ma=q.get('ma'),noi=q.get('o')||'',me=window.opener,hop=/^https:\/\/[a-z0-9-]+\.googleusercontent\.com$/.test(noi)&&ma&&me,PHUT=3;
-let g=null,gui=null;
-async function raWav(b){const A=window.AudioContext||window.webkitAudioContext,c=new A();let d;try{d=await c.decodeAudioData(await b.arrayBuffer())}finally{c.close()}
-  const n=Math.ceil(d.duration*16000),o=new OfflineAudioContext(1,n,16000),s=o.createBufferSource();s.buffer=d;s.connect(o.destination);s.start();const x=(await o.startRendering()).getChannelData(0);
-  let to=0;const v=new DataView(new ArrayBuffer(44+n*2)),w=(p,t)=>[...t].forEach((c,i)=>v.setUint8(p+i,c.charCodeAt()));w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,16000,true);v.setUint32(28,32000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
-  for(let i=0;i<n;i++){const y=Math.max(-1,Math.min(1,x[i]||0));to=Math.max(to,Math.abs(y));v.setInt16(44+i*2,y*32767,true)}
-  return{dai:d.duration,to,b64:await new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result.split(',')[1]);f.onerror=no;f.readAsDataURL(new Blob([v]))})}}
-
-const noiChu=s=>$('tt').textContent=s,tra=x=>{try{me.postMessage({ma,...x},noi)}catch{}},dong=()=>{window.close();setTimeout(()=>{noiChu('Xong. Bạn quay lại app nhé.');$('song').hidden=$('tg').hidden=$('xong').hidden=$('lai').hidden=$('huy').hidden=true},400)};
-function tat(x){clearInterval(x?.dh);cancelAnimationFrame(x?.ve);x?.st?.getTracks().forEach(t=>t.stop());x?.ac?.close().catch(()=>{})}
-function hong(s){tat(g);g=null;noiChu(s);$('xong').hidden=true;$('lai').hidden=false}
-async function thu(){const x=g={};$('lai').hidden=true;noiChu('Đang mở micro');$('tg').textContent='0:00';
-  try{x.st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch{if(x==g)hong('Chưa có quyền dùng micro. Bấm Thử lại, rồi chọn Cho phép.');return}
-  if(x!=g)return tat(x);
-  const khuc=[],kieu=['audio/mp4','audio/webm'].find(t=>MediaRecorder.isTypeSupported?.(t)),m=x.m=new MediaRecorder(x.st,kieu?{mimeType:kieu}:{});
-  m.ondataavailable=e=>e.data.size&&khuc.push(e.data);
-  m.onstop=async()=>{if(x!=g)return;tat(x);$('xong').hidden=true;noiChu('Đang gửi về app');
-    try{const w=await raWav(new Blob(khuc,{type:m.mimeType}));if(w.dai<.6||w.to<.01)return hong('Chưa nghe được gì. Bạn nói gần máy hơn rồi thử lại nhé.');
-      let n=0;tra({wav:w.b64});clearInterval(gui);gui=setInterval(()=>{if(++n<4)return tra({wav:w.b64});clearInterval(gui);hong('App chưa nhận được. Quay lại app, bấm Nói một lần nữa.')},2000)}catch{hong('Đoạn thu bị lỗi. Bạn thử lại nhé.')}};
-  x.st.getTracks().forEach(t=>t.onended=()=>xong());m.start();const t0=Date.now();noiChu('Đang nghe, bạn cứ nói');$('xong').hidden=false;
-  x.dh=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1e3);$('tg').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(s>=PHUT*60)xong()},250);
-  try{const c=x.ac=new(window.AudioContext||window.webkitAudioContext)(),a=c.createAnalyser(),d=new Uint8Array(256),I=[...$('song').children],l=I.map(()=>0);let k=0;a.fftSize=256;c.createMediaStreamSource(x.st).connect(a);c.resume?.();
-    const ve=()=>{if(x!=g)return;a.getByteTimeDomainData(d);if(k++%5==0){l.shift();l.push(Math.min(1,Math.max(...d.map(y=>Math.abs(y-128)))/50));I.forEach((e,i)=>e.style.transform='scaleY('+(.08+l[i]*.92)+')')}x.ve=requestAnimationFrame(ve)};ve()}catch{}}
-function xong(){if(g?.m?.state=='recording')g.m.stop()}
-addEventListener('message',e=>{if(e.source==me&&e.origin==noi&&e.data?.ma==ma&&e.data.nhan){clearInterval(gui);dong()}});
-$('xong').onclick=xong;$('lai').onclick=thu;$('huy').onclick=()=>{const x=g;g=null;tat(x);clearInterval(gui);tra({huy:1});dong()};
-if(hop)thu();else{noiChu('Trang này do app Sổ tay mở ra khi bạn bấm Nói.');$('song').hidden=$('tg').hidden=$('huy').hidden=true}
+// Trang này là cái vỏ trống: không chứa dữ liệu, không chứa mã. Có đúng đường dẫn riêng mới tải được sổ từ Google của chủ sổ.
+addEventListener('DOMContentLoaded',()=>{
+const $=i=>document.getElementById(i),kho={get:k=>{try{return localStorage[k]||''}catch{return''}},set:(k,v)=>{try{localStorage[k]=v}catch{}}},
+tach=s=>{const m=String(s).match(/#k=([\w-]{20,})\.(APP-[\w-]{60,})/);return m?{id:m[1],ma:m[2]}:null};
+let K=tach(location.hash);
+if(K){if(kho.get('so-khoa')!=JSON.stringify(K)){kho.set('so-khoa',JSON.stringify(K));kho.set('so-trang','')}if(navigator.standalone!==false)history.replaceState(null,'',location.pathname)}
+else try{K=JSON.parse(kho.get('so-khoa'))}catch{}
+// Gắn vào đầu trang app, thay cho phần gọi máy chủ của Google
+function noi(K){
+  const goi=async(f,a)=>{const r=await fetch('https://script.google.com/macros/s/'+K.id+'/exec',{method:'POST',credentials:'omit',body:JSON.stringify({ma:K.ma,f,a})}),o=await r.json();if(o.loi)throw new Error(o.loi);return o.r};
+  const moi=async b=>{try{if(!b||JSON.parse(localStorage['so-trang']||'{}').ban==b)return;localStorage['so-trang']=JSON.stringify(await goi('trang',[]))}catch{}};
+  const mk=(s,l)=>new Proxy({},{get:(_,k)=>k=='withSuccessHandler'?x=>mk(x,l):k=='withFailureHandler'?x=>mk(s,x):(...a)=>{goi(k,a).then(r=>{s?.(r);if(k=='docSo')moi(r?.ban)},e=>l?.(e))}});
+  window.google={script:{run:mk()}};window.soRieng=goi}
+const DAU=[...document.querySelectorAll('meta[name],link[rel=apple-touch-icon]')].map(e=>e.outerHTML).join('');
+const ve=h=>{const x='<script>('+noi+')('+JSON.stringify(K).replace(/</g,'\\u003c')+')<\/script>';h=h.replace(/<meta name="viewport"[^>]*>/,'').replace(/<head>/i,()=>'<head>'+DAU+x);document.open();document.write(h);document.close()};
+const hoi=(t,g)=>{$('tt').textContent=t;$('gt').textContent=g;$('f').hidden=false;$('lai').hidden=true};
+$('f').onsubmit=e=>{e.preventDefault();const k=tach($('o').value);if(!k)return hoi('Đường dẫn chưa đúng','Chép lại nguyên dòng https có chữ #k= trong Apps Script rồi dán vào đây.');K=k;kho.set('so-khoa',JSON.stringify(k));kho.set('so-trang','');mo()};
+async function mo(){$('f').hidden=$('lai').hidden=true;$('tt').textContent='Đang mở sổ';$('gt').textContent='';
+  let t;try{t=JSON.parse(kho.get('so-trang'))}catch{}if(t?.h)return ve(t.h);
+  try{noi(K);t=await window.soRieng('trang',[])}catch(e){if(/SAI_MA/.test(e.message))return hoi('Đường dẫn này hết dùng được','Chạy hàm linkIphone trong Apps Script, chép đường dẫn mới rồi dán vào đây.');$('tt').textContent='Chưa mở được sổ';$('gt').textContent='Kiểm tra mạng rồi bấm Thử lại.';$('lai').hidden=false;return}
+  kho.set('so-trang',JSON.stringify(t));ve(t.h)}
+$('lai').onclick=mo;
+K?.id&&K.ma?mo():hoi('Dán đường dẫn app','Chép dòng https có chữ #k= trong Apps Script rồi dán vào đây. Chỉ làm một lần.')});
 </script></body></html>
